@@ -141,5 +141,9 @@ https://www.linkedin.com/in/jaidev-sharma
 </p>
 
 <p align="center">
-  <img src="https://camo.githubusercontent.com/e1de32438d8f94bf92a8841d4b07ffa9eab252cb67714691496a2b2236d540a7/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d6772616469656e7426637573746f6d436f6c6f724c6973743d31322c31352c3230266865696768743d3132302673656374696f6e3d666f6f74657226746578743d5468616e6b7325323062792126666f6e7453697a653d323826666f6e74436f6c6f723d30304630464626616e696d6174696f6e3d7477696e6b6c696e67" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0a0e17,181a26,2a1b4e&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=28&fontColor=00C4FF&animation=twinkling" width="100%" alt="Footer Banner" />
+</p>
+
+<p align="center">
+  <em>"Intelligence that compounds."</em>
 </p>
